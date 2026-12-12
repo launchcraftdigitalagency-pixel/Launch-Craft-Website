@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" fill="none">
+<defs><linearGradient id="blue" x1="30" y1="20" x2="230" y2="175" gradientUnits="userSpaceOnUse"><stop stop-color="#42B6FF"/><stop offset=".55" stop-color="#1769FF"/><stop offset="1" stop-color="#0645C8"/></linearGradient><linearGradient id="slash" x1="5" y1="155" x2="245" y2="12" gradientUnits="userSpaceOnUse"><stop stop-color="#1769FF"/><stop offset=".55" stop-color="#42B6FF"/><stop offset="1" stop-color="#0874FF"/></linearGradient></defs>
+<path d="M36 157 91 34h49l-37 83h83l-49 40H36Z" fill="#F5F7FA"/>
+<path d="M151 72c14-31 44-49 78-49 29 0 52 12 67 33l-34 25c-9-12-20-18-35-18-17 0-30 8-38 23l-38 68h-53l53-82Z" fill="url(#blue)"/>
+<path d="M95 166 268 12" stroke="url(#slash)" stroke-width="9" stroke-linecap="round"/>
+<path d="M283 25v145" stroke="#1769FF" stroke-width="1.5" opacity=".8"/>
+<text x="315" y="82" fill="#F5F7FA" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="800" letter-spacing="2">LAUNCH</text>
+<text x="315" y="143" fill="#1769FF" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="800" letter-spacing="2">CRAFT</text>
+<text x="318" y="174" fill="#D7DFEC" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="10">DIGITAL AGENCY</text>
+</svg>
